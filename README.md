@@ -2,7 +2,7 @@
 
 Achilles Vault is a self-hosted team vault for passwords, logins, API keys, recovery codes, and secure notes. Teams run the vault server on-premises or in their own cloud environment; members use a Windows desktop client that connects to that server.
 
-> **Development status:** Product foundation only. No credential storage or cryptographic implementation exists yet. Do not use this repository to store real secrets.
+> **Development status:** Interactive Stage 2 review UI. No credential storage or cryptographic implementation exists yet. Do not use this repository to store real secrets.
 
 ## Product goals
 
@@ -31,4 +31,17 @@ The initial direction is a React + TypeScript interface packaged as a Windows de
 
 ## Development
 
-The application stack and runnable commands have not been established yet. Do not assume a build, test, or release command until the application scaffold and its CI workflows are added.
+The review UI is implemented using React, TypeScript, Vite, GSAP, Lucide and React Bits AnimatedContent. It uses fictional, in-memory data; changes reset on reload. Server connection, identity, role enforcement, encryption, recovery and Tauri packaging are future stages.
+
+Run locally with Node.js 22 or newer:
+
+```sh
+npm ci
+npm run dev
+```
+
+Build the review UI with `npm run build`; serve the built output using `npm run preview`. The existing Node-detection build workflow can build the scaffold on PRs.
+
+The UI uses one system font family (Segoe UI on Windows), a graphite navigation pane, neutral surfaces and one muted teal accent. Motion uses the React Bits [AnimatedContent](https://github.com/DavidHDev/react-bits/tree/main/src/ts-default/Animations/AnimatedContent) component and GSAP. Its license is retained in [src/components/REACT-BITS-LICENSE.md](src/components/REACT-BITS-LICENSE.md).
+
+Do not enter real credentials in the review UI. The demo reveals and copies a fixed fictional value only.
