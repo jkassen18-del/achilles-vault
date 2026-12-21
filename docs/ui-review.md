@@ -14,4 +14,4 @@ The desktop workspace uses a three-pane layout: navigation, searchable item list
 - `npm run dev`
 - `npm run build`
 
-The initial build was successful locally. A browser screenshot could not be captured because Chromium was unavailable; interactive behavior should be reviewed in a real browser. No installer exists yet.
+The initial build was successful locally. The compiled standalone HTML was rendered in Chromium at 1440 × 900 and visually inspected. Interaction testing remains outstanding. No installer exists yet.
